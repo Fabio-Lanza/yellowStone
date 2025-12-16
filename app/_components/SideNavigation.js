@@ -40,7 +40,7 @@ function SideNavigation() {
           </li>
         ))}
 
-        <li className='mt-auto'>
+        <li className='mt-[500px]'>
           <SignOutButton />
         </li>
       </ul>

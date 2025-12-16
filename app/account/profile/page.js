@@ -1,5 +1,11 @@
 import SelectCountry from "@/app/_components/SelectCountry";
 
+
+export const metadata = {
+  title: "Luxery Hotel",
+  description: "Update Profile",
+};
+
 export default function Page() {
   // CHANGE
   const countryFlag = "pt.jpg";

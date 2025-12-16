@@ -1,5 +1,10 @@
 import ReservationCard from "@/app/_components/ReservationCard";
 
+export const metadata = {
+  title: "Luxery Hotel",
+  description: "Update Profile",
+};
+
 export default function Page() {
   // CHANGE
   const bookings = [];
